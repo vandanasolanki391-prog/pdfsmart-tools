@@ -127,10 +127,7 @@
     </p>
 <h2>2. File Processing</h2>
 <p>
-      Some PDFSmart Tools features require you to select or upload a
-      file so that the requested operation can be performed. Depending
-      on the tool, processing may take place on our server or through
-      another service used by the feature.
+      Most page editing, merging, image conversion, OCR and text-extraction features process the selected file in your browser. The Protect PDF, Unlock PDF, Compress PDF, Repair PDF and PDF-to-Excel features send the selected file to our Flask processing service hosted on Render. The contact form is handled by FormSubmit. Some tools also load scripts and libraries from third-party content delivery networks; those providers may receive standard connection information when your browser requests those resources.
     </p>
 <p>
       Please review the behaviour of the relevant tool before uploading
@@ -152,9 +149,7 @@
       one hour when a subsequent conversion starts.
     </p>
 <p>
-      Other tools may process files in memory rather than saving
-      separate temporary files. File handling depends on the specific
-      tool and its implementation.
+      The Protect PDF, Unlock PDF, Compress PDF and Repair PDF endpoints process uploaded file data in server memory and return the generated PDF. PDF-to-Excel uses temporary files on the server as described above. Browser-based tools generally process the selected document locally in your browser, although your browser still requests the website's scripts and libraries from their respective providers.
     </p>
 <p>
       We aim to retain uploaded files only for as long as necessary
@@ -226,10 +221,7 @@
       maintaining their services.
     </p>
 <p>
-      If analytics or other third-party services are enabled, those
-      services may collect information such as pages visited, browser
-      and device details, approximate location, referral information,
-      and general usage data, in accordance with their own policies.
+      Google Analytics is included on the website and may collect information such as pages visited, browser and device details, approximate location, referral information and general usage data, in accordance with Google's policies. The site also uses Google AdSense for advertising and FormSubmit to deliver contact-form messages. Third-party content delivery networks provide some scripts and libraries used by the tools.
     </p>
 <p>
       Third-party providers process information under their applicable
